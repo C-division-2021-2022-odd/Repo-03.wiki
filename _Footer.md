@@ -1,7 +1,1 @@
-3.1 Morphological Chart
-|SL.NO|Subfunctions|Means 1|Means 2|Means 3|Means 4|
-|-----|------------|-------|------|--------|-------|
-|1|pick the load|fork|gripper![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY-ZgBBGSUeZcwnveLgsQV1JZ2qO_GUD6rCA&usqp=CAU)|hook![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZNrVjuXm3xFla8nOBmyXUF5J5-NudO_oBFw&usqp=CAU)|bucket|
-|2|carry the load|d.c motor![](https://m.media-amazon.com/images/I/61H+0kIGnZL._SX342_.jpg)|Roller limit switch![](https://4.imimg.com/data4/NL/KO/MY-34361170/limit-switch-roller-500x500.jpg)|conveyor belt![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYV2erDlN0iEZMeuLAWDRZVys1BQjSLQ9KwA&usqp=CAU)|Pully![](https://5.imimg.com/data5/IJ/AG/UX/ANDROID-75999437/product-jpeg-500x500.jpg)|
-|3|moment of machine|wheels![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXiNBlkmwUs7ggVmGs15vEjcObD2JTep9_IA&usqp=CAU)|ackerman steering![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg4flPn6RDePskkIjRhjkvIG9ivIu4hdeWaA&usqp=CAU)|forklift![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS46JvizQVt85cRl4FZDvmjwJZKden6_cJEIQ&usqp=CAU)|
-|4|indication|proximity sensor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk6lyxEu_JEP56mBtAr127yGILrZBWzCDpzQ&usqp=CAU)|alarm![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScTiFk23l4JSnuwUOzEdMa6FZ-NgLVmitkIQ&usqp=CAU)|buzzer![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeWVYC7EXcgPSIqMVqzg_q8dyIkoFH7uIq2A&usqp=CAU)|Speaker![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYlZWdBOcOjyLw_tIpFBEPDb3LyvqxQUMpTQ&usqp=CAU)|
+
