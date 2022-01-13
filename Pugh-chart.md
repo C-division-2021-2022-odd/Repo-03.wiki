@@ -5,4 +5,4 @@
 |Portability|5|+|Detum|+|+|
 |Use of standard parts|6|++|Detum|+|-|
 |Cost|4|-|Detum|-|-|
-|Total|32|12|6|0|-22|
+|Total|32|12|0|6|-22|
